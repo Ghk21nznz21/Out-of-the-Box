@@ -9,535 +9,181 @@
     },
     {
       "id": 2,
-      "text": "the most recent lie you've told",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 3,
-      "text": "your biggest fear in relationships",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 4,
-      "text": "your biggest red flag",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 5,
-      "text": "something you've never told anyone",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 6,
       "text": "the worst date you've ever been on",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 7,
+      "id": 3,
       "text": "your most embarrassing drunk story",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 8,
-      "text": "one thing you'd change about yourself",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 9,
-      "text": "the boldest thing you've done for love",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 10,
-      "text": "your most awkward moment",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 11,
-      "text": "something you're ashamed of",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 12,
+      "id": 4,
       "text": "the most trouble you've been in",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 13,
-      "text": "the last time you stole something and what",
+      "id": 5,
+      "text": "the last thing you stole",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 14,
+      "id": 6,
       "text": "a guilty pleasure no one knows about",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 15,
-      "text": "your biggest regret",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 16,
+      "id": 7,
       "text": "the most embarrassing music in your playlist",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 17,
-      "text": "your last search history",
+      "id": 8,
+      "text": "your 24 hour browser history",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 18,
-      "text": "the craziest thing you've done to impress someone",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 19,
+      "id": 9,
       "text": "your most embarrassing photo",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 20,
+      "id": 10,
       "text": "something you've pretended to like for someone else",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 21,
+      "id": 11,
       "text": "the worst thing you've said behind someone's back",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 22,
-      "text": "your biggest insecurity",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 23,
+      "id": 12,
       "text": "something you judge people for but also do yourself",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 24,
-      "text": "your most irrational fear",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 25,
-      "text": "your most romantic date idea",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 26,
-      "text": "one thing that instantly makes you attracted to someone",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 27,
-      "text": "the sweetest thing someone has done for you",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 28,
-      "text": "your love language",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 29,
-      "text": "one thing about your partner that drives you crazy",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 30,
-      "text": "your biggest fear about falling in love",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 31,
-      "text": "your best relationship advice",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 32,
-      "text": "one thing you wish your partner knew about you",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 33,
-      "text": "something you've always wanted to try with your partner",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 34,
+      "id": 13,
       "text": "your favorite sex position",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 35,
+      "id": 14,
       "text": "your worst sex experience",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 36,
+      "id": 15,
       "text": "your biggest kink",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 37,
-      "text": "your biggest turn-on",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 38,
-      "text": "your biggest turn-off",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 39,
+      "id": 16,
       "text": "your craziest sex story",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 40,
+      "id": 17,
       "text": "the weirdest place you've had sex",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 41,
+      "id": 18,
       "text": "your most controversial opinion",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 42,
-      "text": "the most toxic thing you've ever done in a relationship",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 43,
-      "text": "the worst thing you've done drunk",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 44,
+      "id": 19,
       "text": "one thing you'd do if you knew you wouldn't be judged",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 45,
-      "text": "one thing you wish you were better at in bed",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 46,
-      "text": "something you've done sexually that you'll never do again",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 47,
-      "text": "something you hate about your own personality",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 48,
-      "text": "your opinion on open relationships",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 49,
-      "text": "the weirdest compliment you've ever received",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 50,
-      "text": "your wildest one-night stand story",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 51,
-      "text": "one thing that would make you walk out mid-date",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 52,
-      "text": "your darkest intrusive thought",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 53,
-      "text": "a sexual experience you'd redo if you could",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 54,
-      "text": "the most taboo thing you secretly find hot",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 55,
+      "id": 20,
       "text": "your most impulsive decision that actually paid off",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 56,
-      "text": "the biggest lie you've told yourself",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 57,
-      "text": "the craziest thing you've ever said",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 58,
-      "text": "the last song you had on repeat",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 59,
+      "id": 21,
       "text": "your go-to karaoke song",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 60,
+      "id": 22,
       "text": "the worst gift you've ever received",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 61,
-      "text": "one habit you're trying to break",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 62,
-      "text": "the last thing you googled",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 63,
-      "text": "your most used emoji",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 64,
-      "text": "a food you pretend to like",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 65,
+      "id": 23,
       "text": "your most embarrassing autocorrect",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 66,
-      "text": "something you're weirdly proud of that's kind of silly",
+      "id": 24,
+      "text": "a rumor you've spread",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 67,
-      "text": "the oldest thing still in your fridge",
+      "id": 25,
+      "text": "who in this room you've thought about romantically",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 68,
-      "text": "something you've forgiven but not forgotten",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 69,
-      "text": "a secret you've kept from your family",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 70,
-      "text": "something you did that you still feel guilty about",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 71,
-      "text": "a rumor you've spread or believed",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 72,
-      "text": "the most jealous you've ever been",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 73,
-      "text": "something you've ghosted or left unresolved",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 74,
-      "text": "the biggest lie you've told your partner",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 75,
-      "text": "if there is someone in this room you've thought about romantically",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 76,
+      "id": 26,
       "text": "your weirdest childhood habit",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 77,
-      "text": "a celebrity you're embarrassed to find attractive",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 78,
-      "text": "the pettiest reason you've ended a relationship",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 79,
+      "id": 27,
       "text": "the worst lie you've told to get out of plans",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 80,
-      "text": "the most desperate thing you've done when lonely",
+      "id": 28,
+      "text": "a time you faked knowing something and got caught",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 81,
-      "text": "a time you pretended to know something you didn't and it backfired",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 82,
-      "text": "the most embarrassing thing in your camera roll right now",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 83,
-      "text": "who in this room you'd hook up with if you had to choose",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 84,
+      "id": 29,
       "text": "the most inappropriate person you've had a crush on",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 85,
-      "text": "a secret you've kept from your best friend",
+      "id": 30,
+      "text": "your body count",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 86,
-      "text": "the worst thing you've done in a relationship that your partner never found out about",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 87,
-      "text": "a time you manipulated someone to get what you wanted",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 88,
-      "text": "your body count (drink if you won't say it)",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 89,
-      "text": "the most recent person you stalked on social media and why",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 90,
-      "text": "something you've done that would change how people in this room see you",
+      "id": 31,
+      "text": "the last person you stalked on social media",
       "yesVotes": 0,
       "noVotes": 0
     }

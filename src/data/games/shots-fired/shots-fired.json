@@ -15,697 +15,523 @@
     },
     {
       "id": 3,
-      "text": "get divorced next?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 4,
       "text": "have a baby next?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
+      "id": 4,
+      "text": "get into a fight defending a friend?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
       "id": 5,
-      "text": "not fight for a friend?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 6,
-      "text": "fight for a friend?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 7,
       "text": "live abroad next?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 8,
+      "id": 6,
       "text": "rob a bank?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 9,
+      "id": 7,
       "text": "have sex with a past partner?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 10,
+      "id": 8,
       "text": "get arrested for public indecency?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 11,
-      "text": "marry someone rich and famous?",
+      "id": 9,
+      "text": "marry someone rich or famous?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 12,
+      "id": 10,
       "text": "go skinny-dipping?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 13,
+      "id": 11,
       "text": "date more than one person at a time?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 14,
-      "text": "survive alone on a deserted island?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 15,
+      "id": 12,
       "text": "forget their best friend's birthday?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 16,
-      "text": "die first in a horror film?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 17,
+      "id": 13,
       "text": "dine and dash?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 18,
+      "id": 14,
       "text": "drop something on the floor and still eat it?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 19,
+      "id": 15,
       "text": "be late to their own wedding?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 20,
-      "text": "run their own business?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 21,
-      "text": "own the most pets?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 22,
-      "text": "have the most children?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 23,
+      "id": 16,
       "text": "forget where they parked their car?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 24,
+      "id": 17,
       "text": "spend all their money on something silly?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 25,
+      "id": 18,
       "text": "take a spontaneous road trip?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 26,
+      "id": 19,
       "text": "crash a wedding?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 27,
+      "id": 20,
       "text": "join a cult?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 28,
+      "id": 21,
       "text": "have a secret tattoo?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 29,
+      "id": 22,
       "text": "wake up in a stranger's bed?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 30,
-      "text": "go back to their ex?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 31,
-      "text": "cheat on their partner?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 32,
+      "id": 23,
       "text": "get drunk first tonight?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 33,
+      "id": 24,
       "text": "fall asleep first?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 34,
-      "text": "sing karaoke?",
+      "id": 25,
+      "text": "hijack the karaoke mic?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 35,
+      "id": 26,
       "text": "flirt their way out of a ticket?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 36,
+      "id": 27,
       "text": "spill a secret after one drink?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 37,
+      "id": 28,
       "text": "believe in a wild conspiracy theory?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 38,
+      "id": 29,
       "text": "get blackout drunk and wake up with zero memory?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 39,
+      "id": 30,
       "text": "get secretly married without telling anyone?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 40,
+      "id": 31,
       "text": "still sleep with a childhood stuffed animal?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 41,
-      "text": "have the messiest room ever?",
+      "id": 32,
+      "text": "have the messiest room?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 42,
+      "id": 33,
       "text": "get lost on a road trip?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 43,
+      "id": 34,
       "text": "kiss more than one person in a night?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 44,
+      "id": 35,
       "text": "have sex in a public place?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 45,
+      "id": 36,
       "text": "roleplay in bed?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 46,
+      "id": 37,
       "text": "have a threesome?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 47,
-      "text": "flirt with a teacher/professor?",
+      "id": 38,
+      "text": "flirt with a teacher or professor?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 48,
+      "id": 39,
       "text": "have the highest screen time?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 49,
-      "text": "have the most money in their bank account right now?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 50,
+      "id": 40,
       "text": "accidentally poison someone with terrible cooking?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 51,
+      "id": 41,
       "text": "take a week to reply to a text?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 52,
+      "id": 42,
       "text": "intentionally give the wrong directions to tourists?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 53,
+      "id": 43,
       "text": "ask for advice but never take it?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 54,
+      "id": 44,
       "text": "cancel plans at the last moment?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 55,
-      "text": "have watched the most shows on Netflix?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 56,
-      "text": "have the most phone numbers in their contacts?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 57,
-      "text": "get married more than once?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 58,
-      "text": "give the best advice?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 59,
+      "id": 45,
       "text": "have read the most books?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 60,
-      "text": "drop everything and travel the world?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 61,
+      "id": 46,
       "text": "dress inappropriately in the office?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 62,
+      "id": 47,
       "text": "sleep with a colleague?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 63,
+      "id": 48,
       "text": "have the most unread work emails?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 64,
+      "id": 49,
       "text": "have the funniest dating story?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 65,
+      "id": 50,
       "text": "go a week without a shower?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 66,
-      "text": "cut their own hair (and think it looks good)?",
+      "id": 51,
+      "text": "cut their own hair and think it looks good?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 67,
+      "id": 52,
       "text": "survive a zombie apocalypse?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 68,
+      "id": 53,
       "text": "lock themselves out of their own home?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 69,
+      "id": 54,
       "text": "laugh in a serious moment?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 70,
+      "id": 55,
       "text": "pretend they don't know someone when they meet them again?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 71,
+      "id": 56,
       "text": "fall asleep during sex?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 72,
+      "id": 57,
       "text": "win a hot dog-eating contest?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 73,
+      "id": 58,
       "text": "forget to pick up their kids from school?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 74,
+      "id": 59,
       "text": "fart in an elevator full of people?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 75,
+      "id": 60,
       "text": "sleep with a friend's family member?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 76,
+      "id": 61,
       "text": "give someone a fake phone number?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 77,
+      "id": 62,
       "text": "have a foot fetish?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 78,
+      "id": 63,
       "text": "make a sex tape?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 79,
-      "text": "enjoy role play?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 80,
-      "text": "have an affair?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 81,
+      "id": 64,
       "text": "give their kid an unusual name?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 82,
+      "id": 65,
       "text": "live the longest?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 83,
-      "text": "become a comedian?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 84,
+      "id": 66,
       "text": "tell a dad joke?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 85,
+      "id": 67,
       "text": "like every cocktail?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 86,
+      "id": 68,
       "text": "be the first on the dance floor?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 87,
+      "id": 69,
       "text": "go out three nights in a row?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 88,
+      "id": 70,
       "text": "hook up with someone they swore they hated?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 89,
-      "text": "sleep at someone's house and steal a hoodie?",
+      "id": 71,
+      "text": "leave with someone's hoodie and never give it back?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 90,
+      "id": 72,
       "text": "join someone in the shower uninvited?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 91,
-      "text": "have a secret kink nobody expects?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 92,
+      "id": 73,
       "text": "speak the most languages?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 93,
-      "text": "have volunteered the most?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 94,
+      "id": 74,
       "text": "convince everyone to take shots?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 95,
+      "id": 75,
       "text": "make the whole room laugh today?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 96,
-      "text": "still be the fittest person in old age?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 97,
+      "id": 76,
       "text": "lie on their resume?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 98,
+      "id": 77,
       "text": "cry during an argument?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 99,
-      "text": "stalk their ex on social media at 3 a.m.?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 100,
+      "id": 78,
       "text": "get kicked out of a bar?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 101,
+      "id": 79,
       "text": "have a secret social media account?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 102,
-      "text": "date someone purely for their money?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 103,
+      "id": 80,
       "text": "drunk-text an ex tonight?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 104,
+      "id": 81,
       "text": "fake an orgasm?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 105,
+      "id": 82,
       "text": "have a sugar daddy or sugar mommy?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 106,
+      "id": 83,
       "text": "send nudes to the wrong person?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 107,
+      "id": 84,
       "text": "hook up with someone in this room?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 108,
+      "id": 85,
       "text": "get caught watching something they shouldn't?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 109,
-      "text": "have the weirdest browser history?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 110,
+      "id": 86,
       "text": "be into BDSM?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 111,
-      "text": "have hooked up with someone everyone knows?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 112,
-      "text": "cheat and never tell anyone?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 113,
+      "id": 87,
       "text": "be secretly subscribed to OnlyFans?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 114,
-      "text": "hook up with a friend's ex?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 115,
+      "id": 88,
       "text": "have the most embarrassing sex story?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 116,
-      "text": "have a walk of shame story they'll never share?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 117,
+      "id": 89,
       "text": "have done something illegal that nobody knows about?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 118,
-      "text": "have a body count they'd never admit to?",
       "yesVotes": 0,
       "noVotes": 0
     }

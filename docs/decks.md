@@ -42,6 +42,7 @@ Nothing sexual involving minors · no hate, slurs or targeting protected groups 
 - Fits: anyone in the room could plausibly be picked; light roast.
 - Avoid: mean-spirited, only one person could fit, too personal.
 - ✅ `accidentally send a text to the wrong person?` ❌ `die alone?`
+- Delete if: **A** flat (nothing to laugh about, or just a checkable fact) · **B** mean, hurtful or creepy · **D** repeated concept.
 - Learned rules: none yet
 
 ## BrandyStorm — Never Have I Ever
@@ -58,7 +59,10 @@ Nothing sexual involving minors · no hate, slurs or targeting protected groups 
 - Fits: people might really choose to drink instead.
 - Avoid: easy answers, traumatic topics, interrogation tone.
 - ✅ `the biggest lie you've told someone in this room` ❌ `your favorite food`
-- Learned rules: none yet
+- Delete if: **A** no tension (nobody would drink to avoid it) · **B** easy to lie / hard to tell the truth · **C** not group fun — about a partner/relationship or inward reflection · **D** repeated concept.
+- Learned rules:
+  - A party game for a group: confessions should entertain the room. Relationship-focused or introspective cards kill the vibe (cut: fears in relationships, red flags, secrets from family, shame, guilt).
+  - A partner-focused card can be saved by removing the partner ("…with your partner" → "…in bed").
 
 ## Booze Roulette — Rank the options
 - File `booze-roulette/booze-roulette.json` · Prompt `Order from best to worst:` · Card: `options` with 2–4 short phrases, no end punctuation
