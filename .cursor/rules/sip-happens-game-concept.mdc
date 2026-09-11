@@ -13,23 +13,12 @@ alwaysApply: true
 
 - **Card-based gameplay**: Draw a card, follow the prompt, sip if applicable
 - **Category = Drink theme**: Each game mode is named after a beverage
-- **Difficulty levels**: Cards have varying intensity/complexity
 - **Special rule**: Drink less if you're drinking the featured beverage for that category
 - **Customization**: Users can create custom cards and mix categories
 
 ### Game Categories (Drink Themes)
 
-| Category          | Drink Theme             |
-| ----------------- | ----------------------- |
-| Dating            | Love on the Rocks       |
-| Never Have I Ever | Champagne & Plot Twists |
-| Would You Rather  | Booze Roulette          |
-| Truth or Drink    | Truth & Tonic           |
-| Pictionary Adult  | Tipsy Doodles           |
-| Most Likely       | Shots Fired             |
-| Deep Talk         | Rum & Reflection        |
-| Hot Topics        | Tequila & Taboos        |
-| Buzzed            | BrandyStorm             |
+Deck list: `src/data/categories.ts`. Deck rules: `docs/decks.md`.
 
 ## Coding Standards
 
@@ -38,12 +27,12 @@ alwaysApply: true
 ```typescript
 // ❌ BAD - Repetitive category definitions
 const category1 = { id: 1, name: "Love on the Rocks" };
-const category2 = { id: 2, name: "Champagne & Plot Twists" };
+const category2 = { id: 2, name: "Truth & Tonic" };
 
 // ✅ GOOD - Centralized data structure
 const CATEGORIES = [
   { id: "dating", name: "Love on the Rocks", icon: "🍸" },
-  { id: "never-have-i-ever", name: "Champagne & Plot Twists", icon: "🥂" },
+  { id: "truth-and-tonic", name: "Truth & Tonic", icon: "🍹" },
 ];
 ```
 
@@ -64,13 +53,11 @@ const CATEGORIES = [
 All game JSON files should follow the same structure:
 
 ```typescript
+// src/data/games/<id>/<id>.json — deck metadata lives in src/data/categories.ts
 {
-  "id": "category-name",
-  "name": "Drink Theme Name",
-  "description": "Brief description",
-  "difficulty": "easy" | "medium" | "hard",
+  "prompt"?: string,          // shown above every card, e.g. "Who's most likely to"
   "cards": [
-    { "id": string, "text": string, "difficulty": string }
+    { "id": number, "text"?: string, "options"?: string[], "yesVotes": number, "noVotes": number }
   ]
 }
 ```

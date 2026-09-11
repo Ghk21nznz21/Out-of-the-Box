@@ -22,7 +22,7 @@ export const games: Game[] = [
   {
     id: "brandystorm",
     name: "BrandyStorm",
-    origin: "Buzzed",
+    origin: "Never Have I Ever",
     description: "Discover secrets and shared experiences",
     emoji: "🍻",
     cardCount: brandystormData.cards.length,
@@ -92,7 +92,7 @@ export const games: Game[] = [
   {
     id: "booze-roulette",
     name: "Booze Roulette",
-    origin: "Would You Rather",
+    origin: "Rank the Options",
     description: "Pick the best (or least worst) from the options",
     emoji: "☠️",
     cardCount: boozeRouletteData.cards.length,

@@ -7,8 +7,6 @@ interface PlayingCardProps {
   color: string;
   prompt?: string;
   options?: string[];
-  /** Points (e.g. sips) corresponding to difficulty level */
-  points?: number;
   /** Callback when user votes (true = yes, false = no) */
   onVote?: (vote: boolean) => void;
   /** If user already voted this session */
@@ -20,7 +18,6 @@ export const PlayingCard = ({
   color,
   prompt,
   options,
-  points,
   onVote,
   voted = null,
 }: PlayingCardProps) => {
@@ -63,11 +60,6 @@ export const PlayingCard = ({
           </div>
         </div>
         <div className="absolute bottom-4 left-0 right-0 flex flex-col items-center gap-2">
-          {points != null && (
-            <span className="text-sm font-medium text-white/80">
-              Points: {points}
-            </span>
-          )}
           {onVote && (
             <div className="flex items-center gap-2">
               <span className="text-xs text-white/70 mr-1">Good card?</span>

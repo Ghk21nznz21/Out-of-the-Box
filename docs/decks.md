@@ -1,0 +1,119 @@
+# Decks
+
+What each deck is for. Read before reviewing or writing cards.
+Deck list, names and prompts live in code (`src/data/categories.ts`, each JSON's `prompt`). If code and this file disagree, code wins — fix this file.
+When a deck is added or changed, update `categories.ts`, the JSON and this file in the same commit.
+
+## Review process
+
+Go deck by deck, cards in id order.
+- Rephrasing that helps (grammar, clarity, known phrase, removing a hard-limit hint) → apply directly to the JSON, keep the id.
+- Deletions → list them in id order with a short reason; Goncalo approves or explains. Nothing is deleted without approval.
+- When his explanation generalises, add it as a **learned rule** below or under the deck. Apply learned rules first in every review.
+
+### Learned rules — all decks
+- Same concept twice → keep the better one (D). A repeated format/pattern is fine (e.g. many role reversals).
+- Anything that hints at kids next to something sexual → delete or rephrase (e.g. "sleepover").
+- No jokes at the expense of a disability.
+- Dark or absurd humour is fine when nobody is really hurt ("drunk baby is no harm").
+
+## Scoring weights (1–5)
+
+| Deck | Connection | Vulnerability | Moral | Fun/Energy | Shock |
+|---|---|---|---|---|---|
+| Shots Fired | 3 | 1 | 1 | 5 | 3 |
+| BrandyStorm | 2 | 3 | 1 | 4 | 5 |
+| Truth & Tonic | 3 | 4 | 2 | 3 | 4 |
+| Booze Roulette | 2 | 1 | 3 | 4 | 2 |
+| Love on the Rocks | 5 | 3 | 1 | 2 | 1 |
+| Rum & Reflection | 3 | 5 | 3 | 1 | 1 |
+| Tequila & Taboos | 2 | 2 | 5 | 2 | 3 |
+| Tipsy Doodles | 1 | 1 | 1 | 5 | 2 |
+
+## Hard limits (all decks)
+
+Nothing sexual involving minors · no hate, slurs or targeting protected groups · nothing that would really hurt someone in the room.
+
+---
+
+## Shots Fired — Most Likely
+- File `shots-fired/shots-fired.json` · Prompt `Who's most likely to` · Card: verb phrase ending in `?`
+- Goal: playful group predictions everyone votes on.
+- Fits: anyone in the room could plausibly be picked; light roast.
+- Avoid: mean-spirited, only one person could fit, too personal.
+- ✅ `accidentally send a text to the wrong person?` ❌ `die alone?`
+- Learned rules: none yet
+
+## BrandyStorm — Never Have I Ever
+- File `brandystorm/brandystorm.json` · Prompt `Drink if ` · Card: `you've …` ending in `.`
+- Goal: reveal surprising but relatable experiences.
+- Fits: splits the room — some have, some haven't.
+- Avoid: things everyone has done, things no one has done, traumatic experiences.
+- ✅ `you've pretended to be sick to skip plans.` ❌ `you've eaten pizza.`
+- Learned rules: none yet
+
+## Truth & Tonic — Truth or Drink
+- File `truth-and-tonic/truth-and-tonic.json` · Prompt `Drink or share ` · Card: noun phrase, no end punctuation
+- Goal: confessions worth drinking to avoid.
+- Fits: people might really choose to drink instead.
+- Avoid: easy answers, traumatic topics, interrogation tone.
+- ✅ `the biggest lie you've told someone in this room` ❌ `your favorite food`
+- Learned rules: none yet
+
+## Booze Roulette — Rank the options
+- File `booze-roulette/booze-roulette.json` · Prompt `Order from best to worst:` · Card: `options` with 2–4 short phrases, no end punctuation
+- Goal: hard choices with interesting trade-offs.
+- Fits: no option obviously best or worst; options differ in kind, not degree.
+- Avoid: obvious ranking, options too similar, boring choices.
+- ✅ `["lose all memories", "never make new ones"]` ❌ `["have $1 million", "have $10"]`
+- Learned rules: none yet
+
+## Love on the Rocks — Dating
+- File `love-on-the-rocks/love-on-the-rocks.json` · No prompt · Card: full question ending in `?`
+- Goal: genuine connection and romantic compatibility — values, life goals, how someone loves.
+- Lighter than Rum & Reflection: made for first dates and dates in general. Lighter, lower-engagement personal questions belong here.
+- Fits: only makes sense between (potential) partners.
+- Avoid: generic icebreakers, questions for any social context, too sexual too fast.
+- ✅ `What does your ideal Sunday morning with a partner look like?` ❌ `What's a book everyone should read?`
+- Learned rules: none yet
+
+## Rum & Reflection — Deep Talk
+- File `rum-and-reflection/rum-and-reflection.json` · No prompt · Card: full question ending in `?`
+- Goal: meaningful, introspective conversation — deeper than Love on the Rocks, and works between friends too.
+- Fits: no correct answer, can't be answered in one word.
+- Avoid: small talk, trivia-like questions.
+- ✅ `What belief have you held onto that you know might be wrong?` ❌ `What's your favorite movie?`
+- Delete if: **A** shallow / small talk · **B** solely about relationships or "getting to know you" → move to Love on the Rocks · **D** repeated concept (keep the best of each concept).
+- Learned rules:
+  - Several cards on one life theme (big events, regret, truths about yourself…) → keep 1–2 of the best per theme, merge or cut the rest.
+  - Prefer concrete, constructive questions over poetic or painful ones — e.g. "biggest decision" over "before and after", "obstacle you've overcome" over "most difficult experience".
+
+## Tequila & Taboos — Hot Topics
+- File `tequila-and-taboos/tequila-and-taboos.json` · No prompt · Card: full question ending in `?`
+- Goal: debate on controversial or morally complex topics.
+- Fits: no clear right answer; divides the room.
+- Avoid: obvious consensus, politics so charged it kills the mood, questions that could really offend.
+- ✅ `Is it ethical to lie to protect someone's feelings?` ❌ `Should people be kind to each other?`
+- Delete only if: **A** obvious answer · **B** too aggressive (can cause real fights) or hard limit · **D** repeated concept.
+- Learned rules:
+  - Personal/reflective questions are fine — getting to know each other, or a personal taboo, is part of this deck.
+  - Intellectual/academic concepts are fine (e.g. centralization vs decentralization).
+  - Heated but fair debates are good ("Do women have it harder than men?" can start real fights between sexes — keep).
+  - Don't turn an open question into yes/no if that makes the answer obvious; "What's your take on…" is fine.
+  - Vague hypotheticals ("erase one thing") → make them specific.
+  - Several cards on one theme → merge into one broad "What's your take on…" card (wealth limit + rich obligation + billionaires → wealth distribution and tax).
+  - A flat yes/no gets a concrete angle to make it debatable (parent test → "mental or financial test").
+
+## Tipsy Doodles — Adult Pictionary
+- File `tipsy-doodles/tipsy-doodles.json` · No prompt · Card: short drawable phrase, no end punctuation
+- Goal: fun, challenging things to draw that cause funny misreads.
+- Fits: drawable in under a minute; adult humor and innuendo welcome.
+- Avoid: abstract concepts, too easy/obvious items, offensive content.
+- ✅ `Walk of shame` ❌ `The meaning of life`
+- Must pass all four: **A** guessable · **B** within hard limits · **C** funny · **D** not a repeated concept.
+- Learned rules:
+  - Best cards are wordplay: a known phrase/idiom drawn literally (Pinocchio politician, fork in the road, elephant in the room, Honeymoon = honey + moon, Puppy yoga).
+  - Abstract or surreal is fine if it's easy to draw or a play on words (keep: juggling clocks, melting clock, man of many masks, puppet cutting its strings). Delete if hard to guess.
+  - Vague outcomes ("gone wrong") → rephrase as one concrete picture.
+  - Too classic / cliché → delete (counts as C).
+  - UNCONFIRMED (Claude's inference): a plain scene or innuendo with no twist is usually C — most of old ids 86–103 and 105–117 were cut.

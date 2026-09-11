@@ -1,7 +1,7 @@
-import { useState, useEffect, useMemo, useCallback } from "react";
+import { useState, useEffect, useCallback } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, ChevronDown } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { PlayingCard } from "@/components/PlayingCard";
 import { games } from "@/data/categories";
 import { motion } from "framer-motion";
@@ -12,12 +12,6 @@ import {
   CarouselItem,
   CarouselApi,
 } from "@/components/ui/carousel";
-import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuCheckboxItem,
-  DropdownMenuTrigger,
-} from "@/components/ui/dropdown-menu";
 
 // Import all card data
 import brandystormData from "@/data/games/brandystorm/brandystorm.json";
@@ -33,7 +27,6 @@ interface Card {
   id: number;
   text?: string;
   options?: string[];
-  difficulty: number;
   yesVotes?: number;
   noVotes?: number;
 }
@@ -55,12 +48,6 @@ const gameCardData: Record<string, GameCardDataEntry> = {
   "booze-roulette": boozeRouletteData,
 };
 
-const difficultyLabels: Record<number, string> = {
-  1: "Level 1",
-  2: "Level 2",
-  3: "Level 3",
-};
-
 const GamePlay = () => {
   const navigate = useNavigate();
   const { gameId } = useParams();
@@ -68,9 +55,6 @@ const GamePlay = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isLoading, setIsLoading] = useState(true);
   const [carouselApi, setCarouselApi] = useState<CarouselApi>();
-  const [selectedLevels, setSelectedLevels] = useState<Set<number>>(
-    new Set([1, 2, 3]),
-  );
   /** Tracks vote per card id for this session (UI state). */
   const [votesByCardId, setVotesByCardId] = useState<Record<number, boolean>>({});
 
@@ -84,10 +68,6 @@ const GamePlay = () => {
     },
     [gameId],
   );
-
-  const filteredCards = useMemo(() => {
-    return allCards.filter((card) => selectedLevels.has(card.difficulty));
-  }, [allCards, selectedLevels]);
 
   useEffect(() => {
     const loadCards = () => {
@@ -117,27 +97,6 @@ const GamePlay = () => {
     });
   }, [carouselApi]);
 
-  useEffect(() => {
-    if (carouselApi) {
-      carouselApi.scrollTo(0);
-      setCurrentIndex(0);
-    }
-  }, [selectedLevels, carouselApi]);
-
-  const toggleLevel = (level: number) => {
-    setSelectedLevels((prev) => {
-      const next = new Set(prev);
-      if (next.has(level)) {
-        if (next.size > 1) {
-          next.delete(level);
-        }
-      } else {
-        next.add(level);
-      }
-      return next;
-    });
-  };
-
   if (!game) {
     navigate("/");
     return null;
@@ -160,26 +119,6 @@ const GamePlay = () => {
               <ArrowLeft className="w-4 h-4 mr-2" />
               Back
             </Button>
-
-            <DropdownMenu>
-              <DropdownMenuTrigger asChild>
-                <Button variant="outline" size="sm" className="gap-2">
-                  Level
-                  <ChevronDown className="w-4 h-4" />
-                </Button>
-              </DropdownMenuTrigger>
-              <DropdownMenuContent align="end">
-                {[1, 2, 3].map((level) => (
-                  <DropdownMenuCheckboxItem
-                    key={level}
-                    checked={selectedLevels.has(level)}
-                    onCheckedChange={() => toggleLevel(level)}
-                  >
-                    {difficultyLabels[level]}
-                  </DropdownMenuCheckboxItem>
-                ))}
-              </DropdownMenuContent>
-            </DropdownMenu>
           </div>
 
           <div className="mb-6">
@@ -187,14 +126,14 @@ const GamePlay = () => {
               {game.name}
             </h1>
             <p className="text-sm text-muted-foreground">
-              Card {filteredCards.length > 0 ? currentIndex + 1 : 0} of{" "}
-              {filteredCards.length}
+              Card {allCards.length > 0 ? currentIndex + 1 : 0} of{" "}
+              {allCards.length}
             </p>
           </div>
         </motion.div>
         {isLoading ? (
           <></>
-        ) : filteredCards.length === 0 ? (
+        ) : allCards.length === 0 ? (
           <div className="text-center py-12 text-muted-foreground">
             No cards avaliable
           </div>
@@ -205,14 +144,13 @@ const GamePlay = () => {
             className="w-full"
           >
             <CarouselContent>
-              {filteredCards.map((card, index) => (
+              {allCards.map((card, index) => (
                 <CarouselItem key={index}>
                   <PlayingCard
                     prompt={gameCardData[gameId]?.prompt}
                     content={card.text}
                     color={game.color}
                     options={card.options}
-                    points={card.difficulty}
                     onVote={(vote) => handleVote(card.id, vote)}
                     voted={votesByCardId[card.id] ?? null}
                   />
