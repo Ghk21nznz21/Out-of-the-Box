@@ -29,3 +29,6 @@ people can change · fate or own luck · friends with an ex · soulmate · after
 
 ## Round 5 — belief cards added (ids 121–125)
 monogamy vs polyamory · people mostly good · love a choice or a feeling · selfless act · know the date you'll die
+
+## Cross-deck duplicates
+Deleted 113 people can change and 121 monogamy vs polyamory (kept in Tequila & Taboos #32, #27).
