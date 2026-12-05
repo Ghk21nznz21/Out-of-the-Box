@@ -64,6 +64,7 @@ export const games: Game[] = [
   {
     id: "shots-fired",
     name: "Shots Fired",
+    comingSoon: true,
     origin: "Most Likely",
     description: "Guess the most likely outcome",
     emoji: "🤔",
