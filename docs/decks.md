@@ -74,6 +74,8 @@ Nothing sexual involving minors · no hate, slurs or targeting protected groups 
   - Answering must be fun for the room — drinking is the escape, not the point. Mild ones (embarrassing music, something you pretended to like) fail.
   - Best if it can be shown: phone, photo, message, browser history — hard to fake.
   - Sex and spicy are welcome; room tension ("who in this room…") works. Mean-about-others and self-judgment are out.
+  - Round 4 (27 of 30 new cards rejected — "too sexual or irrelevant"): the deck already has ~7 sex cards; that's the cap. More sex variations (best sex, last time, virginity, threesome) read as too much.
+  - Generic story prompts ("your best night out", "your best festival story", "a secret you've never told your parents", "something illegal you've done") are irrelevant: everyone has a bland answer. A new card needs its own sharp angle, not a variation on a theme already in the deck.
 
 ## Booze Roulette — Rank the options
 - File `booze-roulette/booze-roulette.json` · Prompt `Order from best to worst:` · Card: `options` with 2–4 short phrases, no end punctuation

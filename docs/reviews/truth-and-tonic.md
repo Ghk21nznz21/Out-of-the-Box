@@ -31,3 +31,6 @@ Old→new: 1→1, 6→2, 7→3, 12→4, 13→5, 14→6, 16→7, 17→8, 19→9, 
 ## Round 3 — Goncalo's ratings on /review (Dec 2026)
 Deleted (👎): 1 embarrassing thing for attention (cringe); 4 most trouble you've been in (vague); 5 last thing you stole; 7 embarrassing music (boring); 10 pretended to like; 11 worst thing said behind someone's back (too intense); 12 judge others but do yourself (too deep); 19 one thing if not judged.
 New cards 32–54: kept 32 last photo in camera roll, 33 screen time (→ "this week"), 40 fantasy never told, 41 last person you sent something flirty to, 46 who here you'd least want on an island, 52 worst thing at a wedding or party, 53 wildest night abroad. The other 16 were rated 👎.
+
+## Round 4 — 30 new cards (ids 55–84)
+Kept 3: 56 your biggest turn-on, 67 the worst thing you've done blackout drunk, 84 the most money you've wasted on something stupid. Deleted the other 27 (too sexual or irrelevant; 58 "the last time you had sex" too deep).
