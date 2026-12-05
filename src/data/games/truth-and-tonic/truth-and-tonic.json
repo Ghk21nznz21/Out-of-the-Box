@@ -2,12 +2,6 @@
   "prompt": "Drink or share ",
   "cards": [
     {
-      "id": 1,
-      "text": "the most embarrassing thing you've done for attention",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 2,
       "text": "the worst date you've ever been on",
       "yesVotes": 0,
@@ -20,26 +14,8 @@
       "noVotes": 0
     },
     {
-      "id": 4,
-      "text": "the most trouble you've been in",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 5,
-      "text": "the last thing you stole",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 6,
       "text": "a guilty pleasure no one knows about",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 7,
-      "text": "the most embarrassing music in your playlist",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -52,24 +28,6 @@
     {
       "id": 9,
       "text": "your most embarrassing photo",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 10,
-      "text": "something you've pretended to like for someone else",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 11,
-      "text": "the worst thing you've said behind someone's back",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 12,
-      "text": "something you judge people for but also do yourself",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -106,12 +64,6 @@
     {
       "id": 18,
       "text": "your most controversial opinion",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 19,
-      "text": "one thing you'd do if you knew you wouldn't be judged",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -184,6 +136,114 @@
     {
       "id": 31,
       "text": "the last person you stalked on social media",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 32,
+      "text": "the last photo in your camera roll",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 33,
+      "text": "your screen time this week",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 40,
+      "text": "your celebrity hall pass",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 41,
+      "text": "a fantasy you've never told anyone",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 46,
+      "text": "who here you'd least want to be stuck on an island with",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 52,
+      "text": "the worst thing you've done at a wedding or party",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 53,
+      "text": "your wildest night out abroad",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 56,
+      "text": "your biggest turn-on",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 67,
+      "text": "the worst thing you've done blackout drunk",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 84,
+      "text": "the most money you've wasted on something stupid",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 89,
+      "text": "the dumbest thing you believed for way too long",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 90,
+      "text": "the most money you've spent on someone who wasn't worth it",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 92,
+      "text": "the worst excuse you've used to leave a date",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 93,
+      "text": "who in this room you'd call to help hide a body",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 96,
+      "text": "the last time you pretended to be busy to avoid someone here",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 98,
+      "text": "the last thing you bought online",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 106,
+      "text": "a celebrity everyone loves that you can't stand",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 109,
+      "text": "the biggest lie on your CV or dating profile",
       "yesVotes": 0,
       "noVotes": 0
     }

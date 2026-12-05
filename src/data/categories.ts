@@ -16,6 +16,8 @@ export interface Game {
   cardCount: number;
   gradient: string;
   color: string;
+  /** Shown greyed out with a "Coming soon" label and can't be opened. */
+  comingSoon?: boolean;
 }
 
 export const games: Game[] = [
@@ -62,6 +64,7 @@ export const games: Game[] = [
   {
     id: "shots-fired",
     name: "Shots Fired",
+    comingSoon: true,
     origin: "Most Likely",
     description: "Guess the most likely outcome",
     emoji: "🤔",
@@ -72,6 +75,7 @@ export const games: Game[] = [
   {
     id: "tipsy-doodles",
     name: "Tipsy Doodles",
+    comingSoon: true,
     origin: "Pictionary Adult",
     description: "Draw challenging and funny scenarios",
     emoji: "🎨",
@@ -92,6 +96,7 @@ export const games: Game[] = [
   {
     id: "booze-roulette",
     name: "Booze Roulette",
+    comingSoon: true,
     origin: "Rank the Options",
     description: "Pick the best (or least worst) from the options",
     emoji: "☠️",

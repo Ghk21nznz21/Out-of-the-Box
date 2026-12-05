@@ -38,19 +38,13 @@
     },
     {
       "id": 7,
-      "text": "What love languages do you prefer to receive, and which do you use to give?",
+      "text": "What love languages do you prefer to receive, and which do you like to give?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
       "id": 8,
       "text": "What new boundaries have you set for yourself in relationships?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 9,
-      "text": "How do you show up for yourself when no one else can?",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -75,12 +69,6 @@
     {
       "id": 13,
       "text": "What was the first thing you noticed about your partner when you met?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 14,
-      "text": "What was something you thought about your partner that you now realize was wrong?",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -223,20 +211,8 @@
       "noVotes": 0
     },
     {
-      "id": 38,
-      "text": "What is your preferred method of receiving affection?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 39,
       "text": "What's something you wish people understood about you sooner?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 40,
-      "text": "What's a belief or perspective that would be a deal breaker for you?",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -255,12 +231,6 @@
     {
       "id": 43,
       "text": "What's your ideal fight in a relationship?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 44,
-      "text": "What's something your parents did really well, and something they could improve on?",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -301,26 +271,8 @@
       "noVotes": 0
     },
     {
-      "id": 51,
-      "text": "What's a song that reminds you of falling in love?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 52,
-      "text": "If we had a free weekend together, what would we do?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 53,
       "text": "What's your most unpopular food opinion?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 54,
-      "text": "What do you find most attractive in a person that isn't physical?",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -337,12 +289,6 @@
       "noVotes": 0
     },
     {
-      "id": 57,
-      "text": "What's a small gesture that means a lot to you?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 58,
       "text": "What's your guilty pleasure TV show?",
       "yesVotes": 0,
@@ -351,12 +297,6 @@
     {
       "id": 59,
       "text": "What's the most romantic city in the world to you?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 60,
-      "text": "Would you rather cook together or be cooked for?",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -373,32 +313,14 @@
       "noVotes": 0
     },
     {
-      "id": 63,
-      "text": "What's your biggest pet peeve in dating?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 64,
       "text": "What's the biggest compromise you've made in a relationship?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 65,
-      "text": "What did your last breakup teach you about yourself?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 66,
       "text": "What's a recurring pattern you've noticed in your relationships?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 67,
-      "text": "How do you handle jealousy when it comes up?",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -415,44 +337,8 @@
       "noVotes": 0
     },
     {
-      "id": 70,
-      "text": "What does commitment mean to you right now?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 71,
       "text": "What's a need you've had in past relationships that wasn't met?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 72,
-      "text": "What's the most vulnerable you've ever been with a partner?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 73,
-      "text": "What's a fear about intimacy you haven't shared with anyone?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 74,
-      "text": "Have you ever been in love with someone who didn't love you back?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 75,
-      "text": "What's the most painful thing a partner has done to you?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 76,
-      "text": "Have you ever stayed in a relationship longer than you should have? Why?",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -469,68 +355,8 @@
       "noVotes": 0
     },
     {
-      "id": 79,
-      "text": "What's the hardest conversation you've had with a partner?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 80,
-      "text": "What's a part of your relationship history you're ashamed of?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 81,
-      "text": "Do you believe your parents' relationship affected your ability to love?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 82,
-      "text": "What's the biggest sacrifice you'd make for love?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 83,
-      "text": "Have you ever lost yourself in a relationship? What happened?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 84,
-      "text": "What's a sexual boundary you've had to enforce in a relationship?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 85,
-      "text": "What's the most honest thing you could say about what you want right now?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 86,
       "text": "What does your ideal partner look like emotionally?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 87,
-      "text": "Have you ever been afraid of being truly known by a partner?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 88,
-      "text": "What's a conversation you need to have but keep putting off?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 89,
-      "text": "What would you need to feel fully safe being yourself in a relationship?",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -549,12 +375,6 @@
     {
       "id": 92,
       "text": "When you're bored, what do you usually do?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 93,
-      "text": "What are the rules you want to establish at home?",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -579,6 +399,48 @@
     {
       "id": 97,
       "text": "What's the biggest culture shock you've had abroad?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 98,
+      "text": "If you were a drink, which one would you be?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 99,
+      "text": "Which fictional character are you most like?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 100,
+      "text": "If your best friend wrote your dating profile, what would it say?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 101,
+      "text": "What animal are you most like in a relationship?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 102,
+      "text": "What song would be your theme song right now?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 103,
+      "text": "What emoji do you use most, and what does it say about you?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 104,
+      "text": "Which condiments do you use the most?",
       "yesVotes": 0,
       "noVotes": 0
     }

@@ -15,7 +15,7 @@ interface GameCardProps {
 }
 
 export const GameCard = ({ game, onClick, index }: GameCardProps) => {
-  const hasNoCards = game.cardCount === 0;
+  const hasNoCards = game.cardCount === 0 || !!game.comingSoon;
 
   return (
     <motion.div
@@ -37,6 +37,9 @@ export const GameCard = ({ game, onClick, index }: GameCardProps) => {
           <span className="text-3xl">{game.emoji}</span>
           <div className="flex-1">
             <h3 className="text-lg font-semibold text-foreground">{game.name}</h3>
+            {game.comingSoon && (
+              <p className="text-xs font-medium text-muted-foreground">Coming soon</p>
+            )}
           </div>
           <Popover>
             <PopoverTrigger asChild>

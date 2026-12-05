@@ -3,6 +3,33 @@ import react from "@vitejs/plugin-react-swc";
 import path from "path";
 import { componentTagger } from "lovable-tagger";
 import { VitePWA } from "vite-plugin-pwa";
+import fs from "fs";
+import type { Plugin } from "vite";
+
+// Dev only: the /review page POSTs its ratings here so they land in docs/reviews/ratings.json.
+const saveRatings = (): Plugin => ({
+  name: "save-ratings",
+  apply: "serve",
+  configureServer(server) {
+    server.middlewares.use("/__ratings", (req, res) => {
+      if (req.method !== "POST") return res.writeHead(405).end();
+      let body = "";
+      req.on("data", (c) => (body += c));
+      req.on("end", () => {
+        try {
+          const data = JSON.parse(body);
+          fs.writeFileSync(
+            path.resolve(__dirname, "docs/reviews/ratings.json"),
+            JSON.stringify(data, null, 2) + "\n",
+          );
+          res.writeHead(204).end();
+        } catch {
+          res.writeHead(400).end();
+        }
+      });
+    });
+  },
+});
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
@@ -12,6 +39,7 @@ export default defineConfig(({ mode }) => ({
   },
   plugins: [
     react(),
+    saveRatings(),
     mode === "development" && componentTagger(),
     VitePWA({
       registerType: "autoUpdate",

@@ -50,8 +50,15 @@ Nothing sexual involving minors · no hate, slurs or targeting protected groups 
 - Goal: reveal surprising but relatable experiences.
 - Fits: splits the room — some have, some haven't.
 - Avoid: things everyone has done, things no one has done, traumatic experiences.
-- ✅ `you've pretended to be sick to skip plans.` ❌ `you've eaten pizza.`
-- Learned rules: none yet
+- ✅ `you've faked it in bed.` ❌ `you've eaten pizza.`
+- Learned rules (Goncalo's ratings, Dec 2026, see `docs/reviews/brandystorm.md`):
+  - **Rule for every card: short and punchy, AND either spicy with a story behind it or a room check.** Check every new card against these before adding it.
+  - Keep cards short and punchy (about 4–7 words). Extra qualifiers ("instantly", "for more than 30 minutes", "or school") make a card worse.
+  - Spicy beats safe: sex, cheating-adjacent dating, mild crime and drugs, drunk stories. Each needs a story behind it, not just a fact.
+  - "Room checks" work: superlatives (`the tallest`, `the most tattoos`) and right-now checks (`checked your phone in the last 5 minutes`). Plain traits with no debate (eye colour, birth season, a vowel in your name) don't.
+  - Funny everyday slips work (`said 'you too' when it made no sense`). Everyday stuff with no laugh in it doesn't (forgot a birthday, broke a phone screen, faked sick): "too common".
+  - Cringe = drinking makes you look sad or exposed, not fun (cried at a movie, stalked someone, sent a nude, lied about body count, want to get married).
+  - Too deep = it could cause real trouble between people in the room (dating app while in a relationship, crush on a friend's partner).
 
 ## Truth & Tonic — Truth or Drink
 - File `truth-and-tonic/truth-and-tonic.json` · Prompt `Drink or share ` · Card: noun phrase, no end punctuation
@@ -63,6 +70,12 @@ Nothing sexual involving minors · no hate, slurs or targeting protected groups 
 - Learned rules:
   - A party game for a group: confessions should entertain the room. Relationship-focused or introspective cards kill the vibe (cut: fears in relationships, red flags, secrets from family, shame, guilt).
   - A partner-focused card can be saved by removing the partner ("…with your partner" → "…in bed").
+  - (Goncalo's ratings, Dec 2026) One specific thing ("the last…", "your worst…", "your most…"), never a vague category ("the most trouble you've been in").
+  - Answering must be fun for the room — drinking is the escape, not the point. Mild ones (embarrassing music, something you pretended to like) fail.
+  - Best if it can be shown: phone, photo, message, browser history — hard to fake.
+  - Sex and spicy are welcome; room tension ("who in this room…") works. Mean-about-others and self-judgment are out.
+  - Round 4 (27 of 30 new cards rejected — "too sexual or irrelevant"): the deck already has ~7 sex cards; that's the cap. More sex variations (best sex, last time, virginity, threesome) read as too much.
+  - Generic story prompts ("your best night out", "your best festival story", "a secret you've never told your parents", "something illegal you've done") are irrelevant: everyone has a bland answer. A new card needs its own sharp angle, not a variation on a theme already in the deck.
 
 ## Booze Roulette — Rank the options
 - File `booze-roulette/booze-roulette.json` · Prompt `Order from best to worst:` · Card: `options` with 2–4 short phrases, no end punctuation
@@ -77,9 +90,17 @@ Nothing sexual involving minors · no hate, slurs or targeting protected groups 
 - Goal: genuine connection and romantic compatibility — values, life goals, how someone loves.
 - Lighter than Rum & Reflection: made for first dates and dates in general. Lighter, lower-engagement personal questions belong here.
 - Fits: only makes sense between (potential) partners.
-- Avoid: generic icebreakers, questions for any social context, too sexual too fast.
-- ✅ `What does your ideal Sunday morning with a partner look like?` ❌ `What's a book everyone should read?`
-- Learned rules: none yet
+- Avoid: questions that assume an existing couple, heavy vulnerability, too sexual too fast.
+- ✅ `What color best describes your personality?` ❌ `If we had a free weekend together, what would we do?`
+- **Core rule (Goncalo, Dec 2026):** must work on a first date. Mix four kinds:
+  - **Light personality** — food, habits, trips, guilty pleasures (`What's your most unpopular food opinion?`). Icebreakers are fine here: they show personality without pressure.
+  - **Imaginative / guessing** — pattern-breakers that are funny and still revealing (`What color best describes your personality?`, `What do you think I was like in high school?`).
+  - **Compatibility, straight talk** — kids, love languages, attachment style, deal breakers, open relationships, sex on the first date.
+  - **Past as a lesson** — what a past relationship or being single taught you; never the pain itself.
+- Learned rules (ratings in `docs/reviews/love-on-the-rocks.md`):
+  - Don't assume an existing couple ("our weekend", "rules at home", "your partner").
+  - No heavy vulnerability (fears about intimacy, insecurity, shame, the most painful thing a partner did) — too much for a date.
+  - One card per topic (love languages, deal breakers, parents and love).
 
 ## Rum & Reflection — Deep Talk
 - File `rum-and-reflection/rum-and-reflection.json` · No prompt · Card: full question ending in `?`
@@ -88,8 +109,15 @@ Nothing sexual involving minors · no hate, slurs or targeting protected groups 
 - Avoid: small talk, trivia-like questions.
 - ✅ `What belief have you held onto that you know might be wrong?` ❌ `What's your favorite movie?`
 - Delete if: **A** shallow / small talk · **B** solely about relationships or "getting to know you" → move to Love on the Rocks · **D** repeated concept (keep the best of each concept).
-- Learned rules:
-  - Several cards on one life theme (big events, regret, truths about yourself…) → keep 1–2 of the best per theme, merge or cut the rest.
+- **Core rule (Goncalo, Dec 2026):** every card asks for the player's own point of view (on a concept, a moment of growth, or a belief) and leans positive. Three card types:
+  - **"What does X mean to you?"** — concepts (happiness, respect, family, being a good person).
+  - **"What did you learn from X?"** — past moments of growth (your parents' relationship, failing at something).
+  - **"What do you believe about X?"** — present-day values, beliefs and opinions, not about the past (religion, friendship vs romance, deal breakers, whether people can change). Personal stance, not a debate topic — debates belong in Tequila & Taboos.
+- Learned rules (ratings in `docs/reviews/rum-and-reflection.md`):
+  - Painful topics only through "what did you learn", and never the heaviest ones. ❌ "your biggest failure" ✅ "What did failing at something teach you?" Darkest period, regret, grief, betrayal, loneliness, trauma, toxic → cut, even as lessons.
+  - At most 1–2 cards per theme, so the same feeling doesn't repeat.
+  - "Where does that come from in you" (childhood, parents) is welcome: the psychological angle.
+  - Clear on first read, and it takes a story to answer, not one word or an obvious answer.
   - Prefer concrete, constructive questions over poetic or painful ones — e.g. "biggest decision" over "before and after", "obstacle you've overcome" over "most difficult experience".
 
 ## Tequila & Taboos — Hot Topics
@@ -99,6 +127,11 @@ Nothing sexual involving minors · no hate, slurs or targeting protected groups 
 - Avoid: obvious consensus, politics so charged it kills the mood, questions that could really offend.
 - ✅ `Is it ethical to lie to protect someone's feelings?` ❌ `Should people be kind to each other?`
 - Delete only if: **A** obvious answer · **B** too aggressive (can cause real fights) or hard limit · **D** repeated concept.
+- **Core rule (Goncalo, Dec 2026 — all 63 cards rated 👍, his best deck):** a big, real question about society, ethics or human nature that everyone has an opinion on and nobody can be "right" about.
+  - One short question that forces a side: "Is…?", "Should…?", "Can…?", or "What's your take on…?" for complex areas.
+  - Heavy topics are welcome here (death penalty, euthanasia, religion, drugs, war) because they're about ideas, not anyone's own pain.
+  - Cover a mix: ethics dilemmas, systems (politics, economy, education), human nature, relationships as a concept (jealousy, monogamy), the future, and "if you could…" hypotheticals.
+  - When a topic is broad, ask for a fix or a concrete position, not just a judgment ("What's missing in the education system, and how would you fix it?" beats "Does school teach what matters?").
 - Learned rules:
   - Personal/reflective questions are fine — getting to know each other, or a personal taboo, is part of this deck.
   - Intellectual/academic concepts are fine (e.g. centralization vs decentralization).

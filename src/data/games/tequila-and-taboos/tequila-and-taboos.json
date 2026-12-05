@@ -20,7 +20,7 @@
     },
     {
       "id": 4,
-      "text": "Does school teach what actually matters?",
+      "text": "What do you think is missing in the education system, and how would you fix it?",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -169,14 +169,8 @@
       "noVotes": 0
     },
     {
-      "id": 29,
-      "text": "What makes someone a good person?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 30,
-      "text": "Should voting be mandatory?",
+      "text": "Should everyone vote, and should voting be mandatory?",
       "yesVotes": 0,
       "noVotes": 0
     },
