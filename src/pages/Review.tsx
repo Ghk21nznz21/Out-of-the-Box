@@ -65,6 +65,9 @@ const Review = () => {
 
   useEffect(() => {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(ratings));
+    // In dev, also save to docs/reviews/ratings.json (see vite.config.ts).
+    if (import.meta.env.DEV && Object.keys(ratings).length)
+      fetch("/__ratings", { method: "POST", body: JSON.stringify(ratings) }).catch(() => {});
   }, [ratings]);
 
   const deck = DECKS[deckId];
