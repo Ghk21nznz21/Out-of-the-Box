@@ -13,7 +13,21 @@ import { toast } from "sonner";
 
 type Card = { id: number; text?: string; options?: string[] };
 type DeckData = { prompt?: string; cards: Card[] };
-type Rating = { r: "good" | "bad"; note?: string };
+type Rating = { r: "good" | "bad"; reasons?: string[]; note?: string };
+
+const BAD_REASONS = [
+  "Too deep",
+  "Too intense",
+  "Too mild",
+  "Boring",
+  "Confusing",
+  "Badly worded",
+  "Cringe",
+  "Mean",
+  "Too niche",
+  "Wrong deck",
+  "Duplicate",
+];
 type Ratings = Record<string, Record<number, Rating>>;
 type Filter = "unrated" | "all" | "good" | "bad";
 
@@ -45,6 +59,9 @@ const Review = () => {
   const [ratings, setRatings] = useState<Ratings>(load);
   const [deckId, setDeckId] = useState(games[0].id);
   const [filter, setFilter] = useState<Filter>("unrated");
+  // Cards rated since the deck/filter last changed stay visible so reasons can be picked.
+  const [pinned, setPinned] = useState<Set<number>>(new Set());
+  useEffect(() => setPinned(new Set()), [deckId, filter]);
 
   useEffect(() => {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(ratings));
@@ -57,7 +74,7 @@ const Review = () => {
     () =>
       (deck?.cards ?? []).filter((c) => {
         const r = deckRatings[c.id]?.r;
-        if (filter === "unrated") return !r;
+        if (filter === "unrated") return !r || pinned.has(c.id);
         if (filter === "all") return true;
         return r === filter;
       }),
@@ -65,11 +82,23 @@ const Review = () => {
     [deckId, filter, ratings],
   );
 
-  const setRating = (id: number, r: Rating["r"]) =>
+  const setRating = (id: number, r: Rating["r"]) => {
+    setPinned((p) => new Set(p).add(id));
     setRatings((prev) => {
       const d = { ...(prev[deckId] ?? {}) };
       if (d[id]?.r === r) delete d[id];
-      else d[id] = { ...d[id], r };
+      else d[id] = { note: d[id]?.note, r, reasons: r === "bad" ? d[id]?.reasons : undefined };
+      return { ...prev, [deckId]: d };
+    });
+  };
+
+  const toggleReason = (id: number, reason: string) =>
+    setRatings((prev) => {
+      const d = { ...(prev[deckId] ?? {}) };
+      if (!d[id]) return prev;
+      const cur = d[id].reasons ?? [];
+      const reasons = cur.includes(reason) ? cur.filter((x) => x !== reason) : [...cur, reason];
+      d[id] = { ...d[id], reasons: reasons.length ? reasons : undefined };
       return { ...prev, [deckId]: d };
     });
 
@@ -210,7 +239,25 @@ const Review = () => {
                     </Button>
                   </div>
                 </div>
-                {r && filter !== "unrated" && (
+                {r?.r === "bad" && (
+                  <div className="mt-2 flex flex-wrap gap-1.5">
+                    {BAD_REASONS.map((reason) => {
+                      const on = r.reasons?.includes(reason);
+                      return (
+                        <button
+                          key={reason}
+                          onClick={() => toggleReason(card.id, reason)}
+                          className={`rounded-full border px-2.5 py-0.5 text-xs ${
+                            on ? "bg-red-600 text-white border-red-600" : "text-muted-foreground"
+                          }`}
+                        >
+                          {reason}
+                        </button>
+                      );
+                    })}
+                  </div>
+                )}
+                {r && (
                   <input
                     className="mt-2 w-full rounded-md border bg-background px-2 py-1 text-sm"
                     placeholder="Why? (optional)"
