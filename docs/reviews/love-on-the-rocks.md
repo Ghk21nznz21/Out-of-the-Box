@@ -13,3 +13,6 @@ Rated by Goncalo on the /review page (Dec 2026): 72 good, 25 bad. Rules in `docs
 
 ## Added (ids 98–104)
 drink you'd be · fictional character · dating profile by your best friend · animal in a relationship · theme song right now · most-used emoji · condiments you use the most
+
+## Round 2
+Deleted: 9 show up for yourself; 44 parents did well / could improve; 67 handle jealousy (near-dup of 41); 89 feel safe being yourself (near-dup of 11). Kept 29 and 33 despite matching Rum & Reflection #51, #52.
