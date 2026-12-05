@@ -95,7 +95,12 @@ Nothing sexual involving minors · no hate, slurs or targeting protected groups 
 - Avoid: small talk, trivia-like questions.
 - ✅ `What belief have you held onto that you know might be wrong?` ❌ `What's your favorite movie?`
 - Delete if: **A** shallow / small talk · **B** solely about relationships or "getting to know you" → move to Love on the Rocks · **D** repeated concept (keep the best of each concept).
-- Learned rules:
+- **Core rule (Goncalo, Dec 2026):** every card asks for the player's own point of view on a moment of growth, and leans positive. Two main templates: **"What does X mean to you?"** (happiness, love, home, freedom) and **"What did you learn from X?"** (first love, a friendship that ended, your parents).
+- Learned rules (ratings in `docs/reviews/rum-and-reflection.md`):
+  - Painful topics only through "what did you learn", and never the heaviest ones. ❌ "your biggest failure" ✅ "What did failing at something teach you?" Darkest period, regret, grief, betrayal, loneliness, trauma, toxic → cut, even as lessons.
+  - At most 1–2 cards per theme, so the same feeling doesn't repeat.
+  - "Where does that come from in you" (childhood, parents) is welcome: the psychological angle.
+  - Clear on first read, and it takes a story to answer, not one word or an obvious answer.
   - Several cards on one life theme (big events, regret, truths about yourself…) → keep 1–2 of the best per theme, merge or cut the rest.
   - Prefer concrete, constructive questions over poetic or painful ones — e.g. "biggest decision" over "before and after", "obstacle you've overcome" over "most difficult experience".
 

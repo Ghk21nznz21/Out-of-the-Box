@@ -1,12 +1,6 @@
 {
   "cards": [
     {
-      "id": 1,
-      "text": "If your life were a movie, what would the audience be yelling at you?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 2,
       "text": "What are the three best improvements you've made to your life?",
       "yesVotes": 0,
@@ -49,12 +43,6 @@
       "noVotes": 0
     },
     {
-      "id": 9,
-      "text": "What's the kindest thing someone has done for you?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 10,
       "text": "What's one thing you want to be remembered for?",
       "yesVotes": 0,
@@ -69,12 +57,6 @@
     {
       "id": 12,
       "text": "If you could relive one day, which would it be?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 13,
-      "text": "What's something you're currently struggling with?",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -121,12 +103,6 @@
       "noVotes": 0
     },
     {
-      "id": 21,
-      "text": "If you could erase one memory, which would it be and why?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 22,
       "text": "What's a moral dilemma you've faced recently?",
       "yesVotes": 0,
@@ -169,38 +145,14 @@
       "noVotes": 0
     },
     {
-      "id": 29,
-      "text": "What's a lesson you learned from someone younger than you?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 30,
       "text": "What's a habit you're trying to break or build?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 31,
-      "text": "What does personal growth mean to you?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 32,
-      "text": "How do you define courage?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 33,
-      "text": "What's a conversation you wish you could have again?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 34,
-      "text": "What's the hardest truth you've had to accept?",
+      "text": "What's a human flaw you've had to accept in yourself?",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -223,12 +175,6 @@
       "noVotes": 0
     },
     {
-      "id": 38,
-      "text": "What's something you wish you could unlearn?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 39,
       "text": "If you could change one thing about your past, what would it be?",
       "yesVotes": 0,
@@ -247,20 +193,8 @@
       "noVotes": 0
     },
     {
-      "id": 42,
-      "text": "Who are two of your lifelong friends, and why do they matter so much?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 43,
       "text": "What can adults learn from how kids see the world?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 44,
-      "text": "What has been your biggest regret in your life?",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -279,12 +213,6 @@
     {
       "id": 47,
       "text": "What makes a conversation meaningful to you?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 48,
-      "text": "Can you live a meaningful life without your friends and family?",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -320,7 +248,7 @@
     },
     {
       "id": 54,
-      "text": "What relationship in your life has required the most growth from you?",
+      "text": "Which person who came into your life surprised you the most?",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -333,24 +261,6 @@
     {
       "id": 56,
       "text": "What's a part of yourself you've hidden to be accepted?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 57,
-      "text": "What would you do differently if you knew no one was watching?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 58,
-      "text": "What's the hardest boundary you've ever had to set?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 59,
-      "text": "What's a sacrifice you made that no one knows about?",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -373,122 +283,8 @@
       "noVotes": 0
     },
     {
-      "id": 63,
-      "text": "What's something you pretend doesn't bother you, but it does?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 64,
-      "text": "When was the last time you cried, and what triggered it?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 65,
-      "text": "What's a dream you quietly gave up on, and do you grieve it?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 66,
-      "text": "What do you need to hear right now that no one is saying?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 67,
-      "text": "What's a question you're afraid to ask yourself?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 68,
       "text": "How do you cope when life feels overwhelming?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 69,
-      "text": "What's a wound from childhood that still affects you today?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 70,
-      "text": "What's the most vulnerable thing you could say to someone you love?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 71,
-      "text": "What role do you tend to play in your friendships, and does it drain you?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 72,
-      "text": "What's a toxic pattern in your life you've only recently recognized?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 73,
-      "text": "What does it take for you to truly let someone in?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 74,
-      "text": "What's the darkest period of your life, and what pulled you out of it?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 75,
-      "text": "Have you ever felt like you were losing yourself? What did that look like?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 76,
-      "text": "What's the most painful thing someone you loved has said to you?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 77,
-      "text": "What's the biggest betrayal you've experienced, and how did it change you?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 78,
-      "text": "What's something you've done that you still haven't forgiven yourself for?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 79,
-      "text": "If you could have one last conversation with someone who's gone, what would you say?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 80,
-      "text": "What's the most honest thing you could say about your mental health right now?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 81,
-      "text": "What's a moment where you realized you were becoming someone you didn't want to be?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 82,
-      "text": "What's the loneliest you've ever felt, even surrounded by people?",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -499,56 +295,92 @@
       "noVotes": 0
     },
     {
-      "id": 84,
-      "text": "What relationship do you mourn the most, and why did it end?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 85,
-      "text": "What's something you've never said out loud because you're afraid of how it sounds?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 86,
-      "text": "What's the most selfless thing you've done that broke something inside you?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 87,
-      "text": "Have you ever stayed in something toxic because leaving felt worse?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 88,
-      "text": "What's a lie you tell yourself to get through the day?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 89,
       "text": "What's the most emotionally raw moment you've shared with another person?",
       "yesVotes": 0,
       "noVotes": 0
     },
     {
-      "id": 90,
-      "text": "When was the last time you felt truly seen by someone?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 91,
-      "text": "If the people closest to you could hear your inner monologue, would they stay?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 92,
-      "text": "What's your purpose in the world?",
+      "text": "Do you think your purpose in life comes from something missing in your childhood?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 93,
+      "text": "What does happiness mean to you?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 94,
+      "text": "What does love mean to you, and where did you learn it?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 95,
+      "text": "What does home mean to you?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 96,
+      "text": "What does freedom mean to you?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 97,
+      "text": "What does a life well lived mean to you?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 98,
+      "text": "What did your first love teach you?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 99,
+      "text": "What did a friendship that ended teach you?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 100,
+      "text": "What did living on your own teach you about yourself?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 101,
+      "text": "What did you learn from your parents' relationship?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 102,
+      "text": "Do you want kids, and why?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 103,
+      "text": "How would you describe yourself in three words, without mentioning work, hobbies or personality?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 104,
+      "text": "When do you feel most like yourself?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 105,
+      "text": "Which of your parents' traits are you glad you got?",
       "yesVotes": 0,
       "noVotes": 0
     }
