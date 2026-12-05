@@ -97,7 +97,7 @@ const GamePlay = () => {
     });
   }, [carouselApi]);
 
-  if (!game) {
+  if (!game || game.comingSoon) {
     navigate("/");
     return null;
   }
