@@ -338,12 +338,6 @@
       "noVotes": 0
     },
     {
-      "id": 99,
-      "text": "you have the most unread messages.",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 100,
       "text": "you're wearing mismatched socks.",
       "yesVotes": 0,
@@ -398,20 +392,8 @@
       "noVotes": 0
     },
     {
-      "id": 109,
-      "text": "you've hooked up in a car.",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 110,
       "text": "you've had a crush on a teacher.",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 111,
-      "text": "you've peed in a pool as an adult.",
       "yesVotes": 0,
       "noVotes": 0
     },

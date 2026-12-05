@@ -52,6 +52,7 @@ Nothing sexual involving minors · no hate, slurs or targeting protected groups 
 - Avoid: things everyone has done, things no one has done, traumatic experiences.
 - ✅ `you've faked it in bed.` ❌ `you've eaten pizza.`
 - Learned rules (Goncalo's ratings, Dec 2026, see `docs/reviews/brandystorm.md`):
+  - **Rule for every card: short and punchy, AND either spicy with a story behind it or a room check.** Check every new card against these before adding it.
   - Keep cards short and punchy (about 4–7 words). Extra qualifiers ("instantly", "for more than 30 minutes", "or school") make a card worse.
   - Spicy beats safe: sex, cheating-adjacent dating, mild crime and drugs, drunk stories. Each needs a story behind it, not just a fact.
   - "Room checks" work: superlatives (`the tallest`, `the most tattoos`) and right-now checks (`checked your phone in the last 5 minutes`). Plain traits with no debate (eye colour, birth season, a vowel in your name) don't.
