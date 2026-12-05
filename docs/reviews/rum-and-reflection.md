@@ -23,3 +23,6 @@ Kept 9 of 13. Deleted: 95 home (badly worded); 98 first love (too mild); 99 frie
 ## Round 3 — added (ids 106–112)
 Picked by Goncalo: respect, family, being a good person, fun now vs ten years ago, really knowing someone. His own: deal breaker in a friendship or relationship; romantic relationships above friendships.
 New rule: a third card type, present-day beliefs and values (see decks.md).
+
+## Round 4 — belief cards added (ids 113–120)
+people can change · fate or own luck · friends with an ex · soulmate · after we die · money and happiness · hard truth to a friend · social media closer or lonelier
