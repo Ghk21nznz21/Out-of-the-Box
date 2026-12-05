@@ -19,3 +19,7 @@ What does happiness / love (and where did you learn it) / home / freedom / a lif
 
 ## Round 2 — new cards rated
 Kept 9 of 13. Deleted: 95 home (badly worded); 98 first love (too mild); 99 friendship that ended (badly worded); 100 living on your own.
+
+## Round 3 — added (ids 106–112)
+Picked by Goncalo: respect, family, being a good person, fun now vs ten years ago, really knowing someone. His own: deal breaker in a friendship or relationship; romantic relationships above friendships.
+New rule: a third card type, present-day beliefs and values (see decks.md).

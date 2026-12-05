@@ -371,6 +371,48 @@
       "text": "Which of your parents' traits are you glad you got?",
       "yesVotes": 0,
       "noVotes": 0
+    },
+    {
+      "id": 106,
+      "text": "What does respect mean to you?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 107,
+      "text": "What does family mean to you?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 108,
+      "text": "What does being a good person mean to you?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 109,
+      "text": "What does fun mean to you now, compared with ten years ago?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 110,
+      "text": "What does it mean to really know someone?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 111,
+      "text": "What's a deal breaker for you in a friendship or relationship?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
+      "id": 112,
+      "text": "Do you think people put romantic relationships above friendships more than they should?",
+      "yesVotes": 0,
+      "noVotes": 0
     }
   ]
 }
