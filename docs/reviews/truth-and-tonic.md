@@ -27,3 +27,7 @@ Rephrased: 75 "if there is someone in this room you've thought about romanticall
 Old→new: 1→1, 6→2, 7→3, 12→4, 13→5, 14→6, 16→7, 17→8, 19→9, 20→10, 21→11, 23→12, 34→13, 35→14, 36→15, 39→16, 40→17, 41→18, 42→19, 44→20, 55→21, 59→22, 60→23, 65→24, 71→25, 75→26, 76→27, 79→28, 81→29, 84→30, 88→31, 89→32
 
 ## Round 5 — deleted new 19 "the most toxic thing you've ever done in a relationship" (C); cards 20–32 shifted down by one → ids 1–31.
+
+## Round 3 — Goncalo's ratings on /review (Dec 2026)
+Deleted (👎): 1 embarrassing thing for attention (cringe); 4 most trouble you've been in (vague); 5 last thing you stole; 7 embarrassing music (boring); 10 pretended to like; 11 worst thing said behind someone's back (too intense); 12 judge others but do yourself (too deep); 19 one thing if not judged.
+New cards 32–54: kept 32 last photo in camera roll, 33 screen time (→ "this week"), 40 fantasy never told, 41 last person you sent something flirty to, 46 who here you'd least want on an island, 52 worst thing at a wedding or party, 53 wildest night abroad. The other 16 were rated 👎.

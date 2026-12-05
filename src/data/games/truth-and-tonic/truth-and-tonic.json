@@ -2,12 +2,6 @@
   "prompt": "Drink or share ",
   "cards": [
     {
-      "id": 1,
-      "text": "the most embarrassing thing you've done for attention",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 2,
       "text": "the worst date you've ever been on",
       "yesVotes": 0,
@@ -20,26 +14,8 @@
       "noVotes": 0
     },
     {
-      "id": 4,
-      "text": "the most trouble you've been in",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 5,
-      "text": "the last thing you stole",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 6,
       "text": "a guilty pleasure no one knows about",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 7,
-      "text": "the most embarrassing music in your playlist",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -52,24 +28,6 @@
     {
       "id": 9,
       "text": "your most embarrassing photo",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 10,
-      "text": "something you've pretended to like for someone else",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 11,
-      "text": "the worst thing you've said behind someone's back",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 12,
-      "text": "something you judge people for but also do yourself",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -106,12 +64,6 @@
     {
       "id": 18,
       "text": "your most controversial opinion",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 19,
-      "text": "one thing you'd do if you knew you wouldn't be judged",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -195,43 +147,7 @@
     },
     {
       "id": 33,
-      "text": "your screen time from yesterday",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 34,
-      "text": "the last voice note you sent",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 35,
-      "text": "the last message you sent your ex",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 36,
-      "text": "the app you'd least want anyone here to open on your phone",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 37,
-      "text": "your worst hookup",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 38,
-      "text": "your most awkward walk of shame",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 39,
-      "text": "the most people you've kissed in one night",
+      "text": "your screen time this week",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -248,62 +164,8 @@
       "noVotes": 0
     },
     {
-      "id": 42,
-      "text": "the last person you sent something flirty to",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 43,
-      "text": "the craziest thing you've done for love",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 44,
-      "text": "your first impression of someone in this room",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 45,
-      "text": "who in this room you'd date if you had to",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 46,
       "text": "who here you'd least want to be stuck on an island with",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 47,
-      "text": "the last thing you lied about to someone in this room",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 48,
-      "text": "the most embarrassing thing your parents caught you doing",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 49,
-      "text": "your most embarrassing moment in front of a crush",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 50,
-      "text": "your most embarrassing nickname",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 51,
-      "text": "the most expensive thing you've broken",
       "yesVotes": 0,
       "noVotes": 0
     },
@@ -316,12 +178,6 @@
     {
       "id": 53,
       "text": "your wildest night out abroad",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 54,
-      "text": "the strangest thing you've googled at 3am",
       "yesVotes": 0,
       "noVotes": 0
     }

@@ -19,7 +19,7 @@ const App = () => (
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/game/:gameId" element={<GamePlay />} />
-          <Route path="/review" element={<Review />} />
+          {import.meta.env.DEV && <Route path="/review" element={<Review />} />}
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
