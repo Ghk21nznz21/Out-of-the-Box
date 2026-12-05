@@ -113,6 +113,11 @@ Nothing sexual involving minors · no hate, slurs or targeting protected groups 
 - Avoid: obvious consensus, politics so charged it kills the mood, questions that could really offend.
 - ✅ `Is it ethical to lie to protect someone's feelings?` ❌ `Should people be kind to each other?`
 - Delete only if: **A** obvious answer · **B** too aggressive (can cause real fights) or hard limit · **D** repeated concept.
+- **Core rule (Goncalo, Dec 2026 — all 63 cards rated 👍, his best deck):** a big, real question about society, ethics or human nature that everyone has an opinion on and nobody can be "right" about.
+  - One short question that forces a side: "Is…?", "Should…?", "Can…?", or "What's your take on…?" for complex areas.
+  - Heavy topics are welcome here (death penalty, euthanasia, religion, drugs, war) because they're about ideas, not anyone's own pain.
+  - Cover a mix: ethics dilemmas, systems (politics, economy, education), human nature, relationships as a concept (jealousy, monogamy), the future, and "if you could…" hypotheticals.
+  - When a topic is broad, ask for a fix or a concrete position, not just a judgment ("What's missing in the education system, and how would you fix it?" beats "Does school teach what matters?").
 - Learned rules:
   - Personal/reflective questions are fine — getting to know each other, or a personal taboo, is part of this deck.
   - Intellectual/academic concepts are fine (e.g. centralization vs decentralization).
