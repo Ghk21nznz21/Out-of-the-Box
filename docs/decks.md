@@ -50,8 +50,14 @@ Nothing sexual involving minors · no hate, slurs or targeting protected groups 
 - Goal: reveal surprising but relatable experiences.
 - Fits: splits the room — some have, some haven't.
 - Avoid: things everyone has done, things no one has done, traumatic experiences.
-- ✅ `you've pretended to be sick to skip plans.` ❌ `you've eaten pizza.`
-- Learned rules: none yet
+- ✅ `you've faked it in bed.` ❌ `you've eaten pizza.`
+- Learned rules (Goncalo's ratings, Dec 2026, see `docs/reviews/brandystorm.md`):
+  - Keep cards short and punchy (about 4–7 words). Extra qualifiers ("instantly", "for more than 30 minutes", "or school") make a card worse.
+  - Spicy beats safe: sex, cheating-adjacent dating, mild crime and drugs, drunk stories. Each needs a story behind it, not just a fact.
+  - "Room checks" work: superlatives (`the tallest`, `the most tattoos`) and right-now checks (`checked your phone in the last 5 minutes`). Plain traits with no debate (eye colour, birth season, a vowel in your name) don't.
+  - Funny everyday slips work (`said 'you too' when it made no sense`). Everyday stuff with no laugh in it doesn't (forgot a birthday, broke a phone screen, faked sick): "too common".
+  - Cringe = drinking makes you look sad or exposed, not fun (cried at a movie, stalked someone, sent a nude, lied about body count, want to get married).
+  - Too deep = it could cause real trouble between people in the room (dating app while in a relationship, crush on a friend's partner).
 
 ## Truth & Tonic — Truth or Drink
 - File `truth-and-tonic/truth-and-tonic.json` · Prompt `Drink or share ` · Card: noun phrase, no end punctuation
