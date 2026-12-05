@@ -84,9 +84,17 @@ Nothing sexual involving minors · no hate, slurs or targeting protected groups 
 - Goal: genuine connection and romantic compatibility — values, life goals, how someone loves.
 - Lighter than Rum & Reflection: made for first dates and dates in general. Lighter, lower-engagement personal questions belong here.
 - Fits: only makes sense between (potential) partners.
-- Avoid: generic icebreakers, questions for any social context, too sexual too fast.
-- ✅ `What does your ideal Sunday morning with a partner look like?` ❌ `What's a book everyone should read?`
-- Learned rules: none yet
+- Avoid: questions that assume an existing couple, heavy vulnerability, too sexual too fast.
+- ✅ `What color best describes your personality?` ❌ `If we had a free weekend together, what would we do?`
+- **Core rule (Goncalo, Dec 2026):** must work on a first date. Mix four kinds:
+  - **Light personality** — food, habits, trips, guilty pleasures (`What's your most unpopular food opinion?`). Icebreakers are fine here: they show personality without pressure.
+  - **Imaginative / guessing** — pattern-breakers that are funny and still revealing (`What color best describes your personality?`, `What do you think I was like in high school?`).
+  - **Compatibility, straight talk** — kids, love languages, attachment style, deal breakers, open relationships, sex on the first date.
+  - **Past as a lesson** — what a past relationship or being single taught you; never the pain itself.
+- Learned rules (ratings in `docs/reviews/love-on-the-rocks.md`):
+  - Don't assume an existing couple ("our weekend", "rules at home", "your partner").
+  - No heavy vulnerability (fears about intimacy, insecurity, shame, the most painful thing a partner did) — too much for a date.
+  - One card per topic (love languages, deal breakers, parents and love).
 
 ## Rum & Reflection — Deep Talk
 - File `rum-and-reflection/rum-and-reflection.json` · No prompt · Card: full question ending in `?`
