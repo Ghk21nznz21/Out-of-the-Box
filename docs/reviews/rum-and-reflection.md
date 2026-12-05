@@ -26,3 +26,6 @@ New rule: a third card type, present-day beliefs and values (see decks.md).
 
 ## Round 4 — belief cards added (ids 113–120)
 people can change · fate or own luck · friends with an ex · soulmate · after we die · money and happiness · hard truth to a friend · social media closer or lonelier
+
+## Round 5 — belief cards added (ids 121–125)
+monogamy vs polyamory · people mostly good · love a choice or a feeling · selfless act · know the date you'll die
