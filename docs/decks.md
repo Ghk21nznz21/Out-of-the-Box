@@ -70,6 +70,10 @@ Nothing sexual involving minors · no hate, slurs or targeting protected groups 
 - Learned rules:
   - A party game for a group: confessions should entertain the room. Relationship-focused or introspective cards kill the vibe (cut: fears in relationships, red flags, secrets from family, shame, guilt).
   - A partner-focused card can be saved by removing the partner ("…with your partner" → "…in bed").
+  - (Goncalo's ratings, Dec 2026) One specific thing ("the last…", "your worst…", "your most…"), never a vague category ("the most trouble you've been in").
+  - Answering must be fun for the room — drinking is the escape, not the point. Mild ones (embarrassing music, something you pretended to like) fail.
+  - Best if it can be shown: phone, photo, message, browser history — hard to fake.
+  - Sex and spicy are welcome; room tension ("who in this room…") works. Mean-about-others and self-judgment are out.
 
 ## Booze Roulette — Rank the options
 - File `booze-roulette/booze-roulette.json` · Prompt `Order from best to worst:` · Card: `options` with 2–4 short phrases, no end punctuation
