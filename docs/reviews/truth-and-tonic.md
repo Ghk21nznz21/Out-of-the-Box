@@ -34,3 +34,6 @@ New cards 32–54: kept 32 last photo in camera roll, 33 screen time (→ "this 
 
 ## Round 4 — 30 new cards (ids 55–84)
 Kept 3: 56 your biggest turn-on, 67 the worst thing you've done blackout drunk, 84 the most money you've wasted on something stupid. Deleted the other 27 (too sexual or irrelevant; 58 "the last time you had sex" too deep).
+
+## Round 5 — 25 new cards (ids 85–109)
+Kept 8: 89 dumbest thing you believed too long, 90 money on someone not worth it, 92 worst excuse to leave a date, 93 who here you'd call to hide a body, 96 pretended to be busy to avoid someone here, 98 last thing you bought online, 106 celebrity you can't stand, 109 biggest lie on your CV or dating profile. Deleted the other 17.
