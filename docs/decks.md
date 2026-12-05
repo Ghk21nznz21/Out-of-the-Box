@@ -95,7 +95,7 @@ Nothing sexual involving minors · no hate, slurs or targeting protected groups 
 - Avoid: small talk, trivia-like questions.
 - ✅ `What belief have you held onto that you know might be wrong?` ❌ `What's your favorite movie?`
 - Delete if: **A** shallow / small talk · **B** solely about relationships or "getting to know you" → move to Love on the Rocks · **D** repeated concept (keep the best of each concept).
-- **Core rule (Goncalo, Dec 2026):** every card asks for the player's own point of view on a moment of growth, and leans positive. Three card types:
+- **Core rule (Goncalo, Dec 2026):** every card asks for the player's own point of view (on a concept, a moment of growth, or a belief) and leans positive. Three card types:
   - **"What does X mean to you?"** — concepts (happiness, respect, family, being a good person).
   - **"What did you learn from X?"** — past moments of growth (your parents' relationship, failing at something).
   - **"What do you believe about X?"** — present-day values, beliefs and opinions, not about the past (religion, friendship vs romance, deal breakers, whether people can change). Personal stance, not a debate topic — debates belong in Tequila & Taboos.
@@ -104,7 +104,6 @@ Nothing sexual involving minors · no hate, slurs or targeting protected groups 
   - At most 1–2 cards per theme, so the same feeling doesn't repeat.
   - "Where does that come from in you" (childhood, parents) is welcome: the psychological angle.
   - Clear on first read, and it takes a story to answer, not one word or an obvious answer.
-  - Several cards on one life theme (big events, regret, truths about yourself…) → keep 1–2 of the best per theme, merge or cut the rest.
   - Prefer concrete, constructive questions over poetic or painful ones — e.g. "biggest decision" over "before and after", "obstacle you've overcome" over "most difficult experience".
 
 ## Tequila & Taboos — Hot Topics
