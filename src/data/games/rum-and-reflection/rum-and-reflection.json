@@ -61,6 +61,12 @@
       "noVotes": 0
     },
     {
+      "id": 13,
+      "text": "What's something you're currently struggling with?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
       "id": 14,
       "text": "What makes you feel most alive?",
       "yesVotes": 0,
@@ -289,6 +295,12 @@
       "noVotes": 0
     },
     {
+      "id": 75,
+      "text": "Have you ever felt like you were losing yourself? What did that look like?",
+      "yesVotes": 0,
+      "noVotes": 0
+    },
+    {
       "id": 83,
       "text": "What's a trauma response you've mistaken for a personality trait?",
       "yesVotes": 0,
@@ -319,12 +331,6 @@
       "noVotes": 0
     },
     {
-      "id": 95,
-      "text": "What does home mean to you?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
       "id": 96,
       "text": "What does freedom mean to you?",
       "yesVotes": 0,
@@ -333,24 +339,6 @@
     {
       "id": 97,
       "text": "What does a life well lived mean to you?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 98,
-      "text": "What did your first love teach you?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 99,
-      "text": "What did a friendship that ended teach you?",
-      "yesVotes": 0,
-      "noVotes": 0
-    },
-    {
-      "id": 100,
-      "text": "What did living on your own teach you about yourself?",
       "yesVotes": 0,
       "noVotes": 0
     },
