@@ -13,4 +13,4 @@ Rated by Goncalo on the /review page (Dec 2026): 53 good, 42 bad, 1 unrated (#71
 youngest person here · under 20% battery · most unread messages · mismatched socks · photos of an ex on your phone · walked into a glass door · fell asleep on public transport and missed your stop · sent a screenshot to the person it was about · snuck into a concert or festival · thrown up in a taxi · drunk-ordered food you don't remember ordering · kissed someone in this room · hooked up in a car · crush on a teacher · peed in a pool as an adult · laughed at a funeral
 
 ## Round 2 — new cards rated
-Kept 13 of 16, and #71 rated good. Deleted: 99 most unread messages; 109 hooked up in a car (duplicate of 17); 111 crush on a teacher (too common).
+Kept 13 of 16, and #71 rated good. Deleted: 99 most unread messages; 109 hooked up in a car (duplicate of 17); 111 peed in a pool as an adult (too common).
